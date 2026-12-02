@@ -3,6 +3,7 @@
 > Free offline Android arcade game by Habibi Apps. Tap to jump, dodge barriers, and cross five planetary zones. Google Play package com.oneapps.voiddash002.
 
 Canonical page: https://akour.github.io/void-dash/
+Sitemap: https://akour.github.io/void-dash/sitemap.xml
 Google Play: https://play.google.com/store/apps/details?id=com.oneapps.voiddash002
 Publisher: Habibi Apps (https://habibiapps.com/#organization). Google Play developer name: Habibi @pps. Legal entity: Ahmed Akour for Online Marketing, Jordan.
 Author: Ahmed Akour (https://habibiapps.com/about/#person).

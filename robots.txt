@@ -1,6 +1,8 @@
+# Project-site file for https://akour.github.io/void-dash/
+# Host-wide crawlers read https://akour.github.io/robots.txt, which this
+# repository cannot publish. Each HTML page also links the sitemap and llms.txt.
+
 User-agent: *
 Allow: /
-
-# Machine-readable summary: https://akour.github.io/void-dash/llms.txt
 
 Sitemap: https://akour.github.io/void-dash/sitemap.xml
