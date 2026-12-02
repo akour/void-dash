@@ -1,12 +1,14 @@
 # Void Dash
 
-Public web home and compliance repository for **Void Dash**, a mobile game from Habibi Apps.
+Public web home and compliance repository for **Void Dash: Space Jump Game**, a free Android arcade game from [Habibi Apps](https://habibiapps.com/).
 
-This repository contains the game's landing page plus the legal pages needed for mobile-store publishing, including its privacy policy and terms. It provides a lightweight public destination for players and store listings while keeping the game-facing web assets separate from the application itself.
+Canonical page: https://akour.github.io/void-dash/
+
+Google Play: https://play.google.com/store/apps/details?id=com.oneapps.voiddash002
 
 ## Contents
 
-- Game landing page
+- Game landing page (`index.html`)
 - Privacy policy
 - Terms of service
-- Public assets used by the website
+- `robots.txt`, `sitemap.xml`, and `llms.txt` for crawlers and answer engines

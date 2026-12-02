@@ -1,0 +1,27 @@
+# Void Dash: Space Jump Game
+
+> Free offline Android arcade game by Habibi Apps. Tap to jump, dodge barriers, and cross five planetary zones. Google Play package com.oneapps.voiddash002.
+
+Canonical page: https://akour.github.io/void-dash/
+Sitemap: https://akour.github.io/void-dash/sitemap.xml
+Google Play: https://play.google.com/store/apps/details?id=com.oneapps.voiddash002
+Publisher: Habibi Apps (https://habibiapps.com/#organization). Google Play developer name: Habibi @pps. Legal entity: Ahmed Akour for Online Marketing, Jordan.
+Author: Ahmed Akour (https://habibiapps.com/about/#person).
+
+## Facts
+
+- Canonical name: Void Dash: Space Jump Game. Also called Void Dash.
+- Platform: Android. Category: Arcade. Content rating: Everyone.
+- Price: free. No ads, no in-app purchases, and no account. Playable offline after install.
+- Data safety declared on Google Play: no data collected and no data shared with third parties.
+- Version 1.0.0. Released 15 June 2026. Updated 22 July 2026.
+- Zones: Earth Orbit, Mars Dust, Europa Ice, Titan Fog, and The Void. Difficulty increases every 10 points.
+- Support email on the Play listing: jjox003@gmail.com
+
+## Pages
+
+- [Game](https://akour.github.io/void-dash/): Public home for the live Play game
+- [Privacy policy](https://akour.github.io/void-dash/privacy.html): No personal data collected
+- [Terms of service](https://akour.github.io/void-dash/terms.html)
+- [Habibi Apps](https://habibiapps.com/): Publisher
+- [Ahmed Akour](https://habibiapps.com/about/): Author
