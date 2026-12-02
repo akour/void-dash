@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Machine-readable summary: https://akour.github.io/void-dash/llms.txt
+
+Sitemap: https://akour.github.io/void-dash/sitemap.xml

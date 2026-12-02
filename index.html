@@ -2,53 +2,234 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Void Dash - Survive the Cosmos</title>
+  <title>Void Dash: Space Jump Game</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tap, jump and dodge obstacles across five planets in a fast offline arcade game by Habibi Apps. Free on Google Play for Android.">
+  <meta name="author" content="Ahmed Akour">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://akour.github.io/void-dash/">
+  <meta property="og:title" content="Void Dash: Space Jump Game">
+  <meta property="og:description" content="Tap, jump and dodge obstacles across five planets in a fast offline arcade game by Habibi Apps. Free on Google Play for Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akour.github.io/void-dash/">
+  <meta property="og:site_name" content="Void Dash: Space Jump Game">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Void Dash: Space Jump Game">
+  <meta name="twitter:description" content="Tap, jump and dodge obstacles across five planets in a fast offline arcade game by Habibi Apps. Free on Google Play for Android.">
+  <link rel="author" href="https://habibiapps.com/about/#person">
   <style>
     body {font-family: Arial, sans-serif; margin: 0; padding: 0; background:#0a0a1a; color:#f5f5f5; line-height:1.5;}
-    header {background:#0a0a1a; padding: 40px 20px; text-align:center;}
-    h1 {color:#00ffff; margin-bottom: 0; font-size: 48px;}
-    h2 {color:#00ffff; margin-top: 40px;}
+    header {background:#0a0a1a; padding: 40px 20px 20px; text-align:center;}
+    h1 {color:#00ffff; margin: 0 auto 8px; font-size: 40px; max-width: 800px;}
+    h2 {color:#00ffff; margin: 40px auto 16px; max-width: 800px;}
     p {max-width:800px; margin:0 auto 20px; font-size:18px;}
-    ul {max-width:800px; margin:0 auto 20px; list-style:none; padding-left:0;}
+    ul, dl {max-width:800px; margin:0 auto 20px;}
+    ul {padding-left: 1.2em;}
     li {margin-bottom:10px;}
     a {color:#00ccff;}
-    .zones li {font-size:20px;}
+    .byline {font-size:20px; margin-bottom: 12px;}
+    .byline a {color:#00ffff;}
+    .lead {font-size:20px;}
+    .play-link {display:inline-block; background:#00ffff; color:#041018; text-decoration:none; font-weight:700; padding:12px 20px; border-radius:6px;}
+    .play-link:hover, .play-link:focus {background:#9fffff;}
+    dt {color:#00ffff; margin-top:14px;}
+    dd {margin:0;}
     footer {background:#0a0a1a; padding:20px; text-align:center; margin-top:40px; font-size:14px;}
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["VideoGame", "MobileApplication"],
+        "@id": "https://akour.github.io/void-dash/#game",
+        "name": "Void Dash: Space Jump Game",
+        "alternateName": "Void Dash",
+        "url": "https://akour.github.io/void-dash/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.oneapps.voiddash002",
+        "sameAs": "https://play.google.com/store/apps/details?id=com.oneapps.voiddash002",
+        "description": "Jump into Void Dash, a fast one-tap space arcade game built around timing, reflexes and high-score chasing. Tap to jump, dodge incoming barriers and survive as the speed increases. Travel through Earth Orbit, Mars Dust, Europa Ice, Titan Fog and The Void. Fully playable offline, with no ads, in-app purchases, or accounts.",
+        "genre": "Arcade",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "contentRating": "Everyone",
+        "isAccessibleForFree": true,
+        "softwareVersion": "1.0.0",
+        "datePublished": "2026-06-15",
+        "dateModified": "2026-07-22",
+        "inLanguage": "en",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Google Play package name",
+          "value": "com.oneapps.voiddash002"
+        },
+        "featureList": [
+          "Fast one-tap arcade gameplay",
+          "Endless jump-and-dodge challenge",
+          "Five unique planetary zones",
+          "Increasing difficulty every 10 points",
+          "Faster barriers and double-obstacle patterns",
+          "High-score tracking",
+          "Smooth, responsive controls",
+          "Fully playable offline",
+          "No ads or in-app purchases",
+          "No accounts or sign-ups"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/apps/details?id=com.oneapps.voiddash002",
+          "availability": "https://schema.org/InStock"
+        },
+        "publisher": {
+          "@id": "https://habibiapps.com/#organization"
+        },
+        "author": {
+          "@id": "https://habibiapps.com/about/#person"
+        },
+        "copyrightHolder": {
+          "@id": "https://habibiapps.com/#organization"
+        },
+        "copyrightYear": 2026
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://habibiapps.com/#organization",
+        "name": "Habibi Apps",
+        "alternateName": ["Habibi @pps", "HabibiApps"],
+        "legalName": "Ahmed Akour for Online Marketing",
+        "url": "https://habibiapps.com/",
+        "email": "akour@habibiapps.com",
+        "sameAs": [
+          "https://play.google.com/store/apps/developer?id=Habibi+%40pps",
+          "https://www.linkedin.com/company/habibi-apps"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://habibiapps.com/about/#person",
+        "name": "Ahmed Akour",
+        "url": "https://habibiapps.com/about/",
+        "email": "akour@habibiapps.com",
+        "homeLocation": {
+          "@type": "Country",
+          "name": "Jordan"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/akour/",
+          "https://github.com/akour"
+        ],
+        "worksFor": {
+          "@id": "https://habibiapps.com/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://akour.github.io/void-dash/#webpage",
+        "url": "https://akour.github.io/void-dash/",
+        "name": "Void Dash: Space Jump Game",
+        "description": "Tap, jump and dodge obstacles across five planets in a fast offline arcade game by Habibi Apps.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://akour.github.io/void-dash/#website",
+          "url": "https://akour.github.io/void-dash/",
+          "name": "Void Dash: Space Jump Game",
+          "publisher": {
+            "@id": "https://habibiapps.com/#organization"
+          }
+        },
+        "about": {
+          "@id": "https://akour.github.io/void-dash/#game"
+        },
+        "mainEntity": {
+          "@id": "https://akour.github.io/void-dash/#game"
+        },
+        "publisher": {
+          "@id": "https://habibiapps.com/#organization"
+        },
+        "author": {
+          "@id": "https://habibiapps.com/about/#person"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header>
-    <h1>VOID DASH</h1>
-    <p>Survive the cosmos</p>
+    <h1>Void Dash: Space Jump Game</h1>
+    <p class="byline"><a href="https://habibiapps.com/">by Habibi Apps</a></p>
+    <p class="lead">Tap, jump and dodge obstacles across five planets in a fast offline arcade game.</p>
+    <p><a class="play-link" href="https://play.google.com/store/apps/details?id=com.oneapps.voiddash002">Get it on Google Play</a></p>
   </header>
   <main>
-    <h2>About the Game</h2>
-    <p>Void Dash is a fast-paced arcade game that tests your reflexes and timing. Tap the screen to jump, avoid incoming barriers, and survive for as long as possible. What starts as a simple challenge quickly becomes an intense test of skill as obstacles speed up, patterns become more dangerous, and each new zone pushes your reactions to the limit.</p>
-    <h2>Planetary Zones</h2>
-    <ul class="zones">
-      <li>🌍 Earth Orbit – Gentle entry zone with turquoise theme.</li>
-      <li>🔴 Mars Dust – Orange-red atmosphere and faster obstacles.</li>
-      <li>🧊 Europa Ice – Icy blue visuals with new obstacle patterns.</li>
-      <li>🌫️ Titan Fog – Foggy purple zone with challenging combinations.</li>
-      <li>⚫️ The Void – Darkest zone with unpredictable patterns.</li>
+    <h2>About the game</h2>
+    <p>Void Dash: Space Jump Game is a free Android arcade game published by <a href="https://habibiapps.com/">Habibi Apps</a>. Google Play lists the developer as Habibi @pps. It was made by <a href="https://habibiapps.com/about/#person">Ahmed Akour</a>.</p>
+    <p>Jump into Void Dash, a fast one-tap space arcade game built around timing, reflexes and high-score chasing. Tap to jump, dodge incoming barriers and survive as the speed increases. Every run starts simple, then becomes a tougher test of focus as obstacle patterns grow faster and more dangerous.</p>
+    <p>Tap. Jump. Dodge. Survive. How far can you travel before the cosmos catches up?</p>
+    <h2>Five cosmic worlds</h2>
+    <p>Travel through Earth Orbit, Mars Dust, Europa Ice, Titan Fog and The Void. Each zone has its own visual identity and rising difficulty.</p>
+    <ul>
+      <li>Earth Orbit</li>
+      <li>Mars Dust</li>
+      <li>Europa Ice</li>
+      <li>Titan Fog</li>
+      <li>The Void</li>
     </ul>
     <h2>Features</h2>
     <ul>
-      <li>Simple one‑tap controls</li>
-      <li>Endless arcade gameplay</li>
-      <li>Five unique space zones</li>
-      <li>Progressive difficulty</li>
-      <li>High score tracking</li>
-      <li>Offline play – no internet required</li>
-      <li>No ads or in‑app purchases</li>
+      <li>Fast one-tap arcade gameplay</li>
+      <li>Endless jump-and-dodge challenge</li>
+      <li>Five unique planetary zones</li>
+      <li>Increasing difficulty every 10 points</li>
+      <li>Faster barriers and double-obstacle patterns</li>
+      <li>High-score tracking</li>
+      <li>Smooth, responsive controls</li>
+      <li>Fully playable offline</li>
+      <li>No ads or in-app purchases</li>
+      <li>No accounts or sign-ups</li>
     </ul>
-    <h2>Policies & Contact</h2>
+    <h2>Google Play listing</h2>
+    <dl>
+      <dt>Install</dt>
+      <dd><a href="https://play.google.com/store/apps/details?id=com.oneapps.voiddash002">https://play.google.com/store/apps/details?id=com.oneapps.voiddash002</a></dd>
+      <dt>Package</dt>
+      <dd>com.oneapps.voiddash002</dd>
+      <dt>Platform</dt>
+      <dd>Android</dd>
+      <dt>Category</dt>
+      <dd>Arcade</dd>
+      <dt>Content rating</dt>
+      <dd>Everyone</dd>
+      <dt>Price</dt>
+      <dd>Free. No ads and no in-app purchases.</dd>
+      <dt>Account and network</dt>
+      <dd>No sign-up. Playable offline after install.</dd>
+      <dt>Data safety</dt>
+      <dd>The Play listing states that the app does not collect data and does not share data with third parties.</dd>
+      <dt>Version</dt>
+      <dd>1.0.0</dd>
+      <dt>Released</dt>
+      <dd>15 June 2026</dd>
+      <dt>Updated</dt>
+      <dd>22 July 2026. Updated Android compatibility for the latest Google Play requirements, with stability improvements and device compatibility updates.</dd>
+      <dt>Developer on Google Play</dt>
+      <dd>Habibi @pps</dd>
+      <dt>Publisher</dt>
+      <dd><a href="https://habibiapps.com/">Habibi Apps</a></dd>
+      <dt>Support</dt>
+      <dd><a href="mailto:jjox003@gmail.com">jjox003@gmail.com</a></dd>
+    </dl>
+    <h2>Policies</h2>
     <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
-    <p>If you have any questions, feel free to reach out at <a href="mailto:jjox003@gmail.com">jjox003@gmail.com</a>.</p>
   </main>
   <footer>
-    <p>© 2026 Void Dash. All rights reserved.</p>
+    <p><a href="https://habibiapps.com/">by Habibi Apps</a> · <a href="https://play.google.com/store/apps/details?id=com.oneapps.voiddash002">Google Play</a></p>
+    <p>© 2026 Habibi Apps. All rights reserved.</p>
   </footer>
 </body>
 </html>
